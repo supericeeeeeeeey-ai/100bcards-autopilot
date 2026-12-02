@@ -1,0 +1,4 @@
+*.log
+browser-profile/
+launcher-status.json
+startup-check.png
